@@ -52,7 +52,7 @@ __metadata:
   resolution: "@cassianolucas/node-core-kit-adapter-fastify@workspace:packages/adapter-fastify"
   dependencies:
     "@cassianolucas/node-core-kit": "workspace:^"
-    fastify: "npm:^5.12.8"
+    fastify: "npm:^5.12.10"
     typescript: "npm:^7.0.2"
     vite: "npm:^8.4.0"
     vitest: "npm:^5.1.2"
@@ -1292,9 +1292,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fastify@npm:^5.12.8":
-  version: 5.12.8
-  resolution: "fastify@npm:5.12.8"
+"fastify@npm:^5.12.10":
+  version: 5.12.10
+  resolution: "fastify@npm:5.12.10"
   dependencies:
     "@fastify/ajv-compiler": "npm:^4.0.5"
     "@fastify/error": "npm:^4.0.0"
@@ -1311,7 +1311,7 @@ __metadata:
     secure-json-parse: "npm:^4.0.0"
     semver: "npm:^7.6.0"
     toad-cache: "npm:^3.7.0"
-  checksum: 10c0/cd79733f38d738a087200d430a7d55e76b2c20ece8b7746c7ec06e2b22251a342b38a54adfe4ae8ef953655fd448e2804d3814cab26f9af117ba5d769e61a577
+  checksum: 10c0/299a561bfd2e22f0fc0339b565e277d7daf7b17925094d2a84ae20fa3b61272d380895b79bb8fc88dc592829a38b9f3f0a0448d5098d43e7fc9d66a537413ccd
   languageName: node
   linkType: hard
 
@@ -1640,7 +1640,7 @@ __metadata:
   dependencies:
     "@cassianolucas/node-core-kit": "workspace:^"
     "@cassianolucas/node-core-kit-adapter-fastify": "workspace:^"
-    fastify: "npm:^5.12.8"
+    fastify: "npm:^5.12.10"
     tsx: "npm:^4.20.0"
     typescript: "npm:^7.0.2"
     vite: "npm:^8.4.0"
@@ -1666,7 +1666,7 @@ __metadata:
     "@cassianolucas/node-core-kit": "workspace:^"
     "@cassianolucas/node-core-kit-adapter-fastify": "workspace:^"
     "@cassianolucas/node-core-kit-adapter-node": "workspace:^"
-    fastify: "npm:^5.12.8"
+    fastify: "npm:^5.12.10"
   languageName: unknown
   linkType: soft
 
